@@ -14,8 +14,8 @@ issueForm.addEventListener("submit", async function (event) {
                 "Content-Type": "application/json"
             },
             body: JSON.stringify({
-                recipientName,
-                achievement
+                recipient_name: recipientName,
+                achievement: achievement
             })
         });
 
@@ -96,6 +96,7 @@ async function loadCertificates() {
             const download = document.createElement("button");
             download.textContent = "PDF";
             download.className = "action-btn";
+
             download.addEventListener("click", () => {
                 window.open(
                     `/api/certificate/${encodeURIComponent(certificate.certificate_id)}/pdf`,

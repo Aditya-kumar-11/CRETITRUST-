@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CertiTrust | Verify</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Certi<span>Trust</span></h2>
+        <a href="index.html">Dashboard</a>
+    </nav>
+
+    <main class="verify-container">
+
+        <div class="verify-card">
+            <p class="eyebrow">PUBLIC VERIFICATION</p>
+            <h1>Verify Certificate</h1>
+
+            <p>
+                Enter the unique certificate ID to verify its authenticity.
+            </p>
+
+            <form id="verifyForm">
+                <input
+                    type="text"
+                    id="certificateId"
+                    placeholder="Example: CT-A1B2C3D4"
+                    required
+                >
+
+                <button type="submit">Verify Certificate</button>
+            </form>
+
+            <div id="verificationResult"></div>
+
+            <a href="index.html" class="back-link">
+                ← Back to Dashboard
+            </a>
+        </div>
+
+    </main>
+
+    <script src="js/verify.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CertiTrust | Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Certi<span>Trust</span></h2>
+        <a href="verify.html">Verify Certificate</a>
+    </nav>
+
+    <main class="container">
+
+        <section class="hero">
+            <div>
+                <p class="eyebrow">CERTIFICATE MANAGEMENT</p>
+                <h1>Welcome to CertiTrust</h1>
+                <p>Issue, manage and verify digital certificates securely.</p>
+            </div>
+        </section>
+
+        <section class="dashboard">
+            <div class="stat-card">
+                <p>Total Certificates</p>
+                <h2 id="totalCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Active Certificates</p>
+                <h2 id="activeCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Revoked Certificates</p>
+                <h2 id="revokedCount">0</h2>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Issue New Certificate</h2>
+
+            <form id="issueForm">
+                <label for="recipientName">Recipient Name</label>
+                <input
+                    type="text"
+                    id="recipientName"
+                    placeholder="Enter recipient name"
+                    required
+                >
+
+                <label for="achievement">Achievement</label>
+                <input
+                    type="text"
+                    id="achievement"
+                    placeholder="Enter achievement or course"
+                    required
+                >
+
+                <button type="submit">Issue Certificate</button>
+            </form>
+
+            <div id="issueMessage"></div>
+        </section>
+
+        <section class="panel">
+            <div class="section-heading">
+                <h2>Issued Certificates</h2>
+                <button class="secondary-btn" onclick="loadCertificates()">
+                    Refresh
+                </button>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Certificate ID</th>
+                            <th>Recipient</th>
+                            <th>Achievement</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="certificateList">
+                        <tr>
+                            <td colspan="5">Loading certificates...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 CertiTrust. Secure credentials, trusted verification.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
